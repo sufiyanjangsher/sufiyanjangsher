@@ -15,7 +15,7 @@
 ---
 
 ## 📫 Connect with Me
-- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/sufiyan-jangsher-sufiyan83024)  
+- 💼 LinkedIn: (https://www.linkedin.com/in/sufiyan-jangsher-sufiyan83024)  
 - 📧 Email: <sufiyankhan83024@gmail.com>  
 
 ---
